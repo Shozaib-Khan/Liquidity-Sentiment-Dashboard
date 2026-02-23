@@ -1,0 +1,6 @@
+aiohttp
+websockets
+uvloop
+pydantic
+numpy
+pandas
